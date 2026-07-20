@@ -5,4 +5,4 @@ This README provides a description of the R code used to produce the numerical s
 
 Zhong, R., Zhang, J.X., and Zhang, C.M. (2026). Nonlinear functional principal component analysis using neural networks. Journal of Multivariate Analysis, 212, {105526}. [https://doi.org/10.1016/j.jmva.2025.105526]
 
-All the code is open-source and available on CRAN under Rou Zhong: https://CRAN.R-project.org/package=nFunNN.
+The code is open-source and available on CRAN under Rou Zhong: https://CRAN.R-project.org/package=nFunNN.
